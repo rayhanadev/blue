@@ -1,5 +1,6 @@
 {
   "name": "blue",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "scripts": {
     "build": "turbo build",
@@ -18,6 +19,7 @@
   "packageManager": "bun@1.2.2",
   "workspaces": [
     "apps/*",
-    "packages/*"
+    "packages/*",
+    "tooling/*"
   ]
 }

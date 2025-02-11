@@ -1,0 +1,7 @@
+{
+  "name": "@repo/typescript-config",
+  "license": "SEE LICENSE IN LICENSE",
+  "files": [
+    "base.json"
+  ]
+}

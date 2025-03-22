@@ -1,0 +1,9 @@
+{
+  "name": "@repo/iac",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "scripts": {
+    "iac:bootstrap": "",
+    "iac:deploy": ""
+  }
+}
